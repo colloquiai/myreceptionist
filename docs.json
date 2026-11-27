@@ -50,7 +50,8 @@
       {
         "group": "Calls",
         "pages": [
-          "calls/call-history"
+          "calls/call-history",
+          "calls/analytics"
         ]
       },
       {
