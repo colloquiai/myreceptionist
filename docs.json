@@ -97,6 +97,11 @@
   "footer": {
     "socials": {}
   },
+  "seo": {
+    "metatags": {
+      "canonical": "https://docs.myreceptionist.au"
+    }
+  },
   "redirects": [
     {
       "source": "/workspace/activity",
