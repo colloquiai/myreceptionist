@@ -22,7 +22,7 @@ There are two kinds of message.
 - **On the card.** A tag beside the card's title counts the must-fix problems on it, such as "1 to fix". A problem that is not about one row is shown in a box at the top of the card, headed "To fix in this step:" or "Worth a look in this step:".
 - **By the receptionist's name.** A tag such as "2 things to fix".
 - **In the Go live bar.** It says, for example, "2 things to fix before the receptionist can go live." Under that is a list of each problem, with the card's name in front. Press one to open the place where it is fixed.
-- **In the panel.** When you open a row with a problem, the message is shown at the top of the panel, in a box headed "To fix in this step:" or "Worth a look in this step:".
+- **In the panel.** When you open a row with a problem, the message is shown at the top of the panel, in a box headed "To fix in this step:" or "Worth a look in this step:". A person opens in a larger box with three parts down its left side, **Details**, **Calls and messages** and **Hours**. Their problems are shown at the top of that box, whichever part you are looking at.
 
 <Frame>
   <img src="/images/receptionist/to-fix-in-this-step.png" alt="The panel for Dana Reyes with the red &quot;To fix in this step:&quot; box at the top." />
@@ -60,31 +60,39 @@ See [Voice and number](/receptionist/voice-and-number).
 
 ## People and teams
 
-All of these must be fixed. A message that starts with a person's name shows on that person's row. The others show in the box at the top of the card.
+All of these must be fixed. A message that starts with a person's name shows on that person's row, and at the top of their box when you open them. The others show in the box at the top of the card.
+
+To fix a person, open them, then press the part of their box named below: **Details** (name, phone numbers, email and **Main contact**), **Calls and messages** (**Calls ring their**, **When a call is put through**, **Send their messages by**) or **Hours** (**Available**).
 
 | The message says | How to fix it |
 |---|---|
 | Add at least one contact. | Add a person. |
-| Choose one contact as the main contact. Calls and messages for anyone not listed go there. | Open the right person and tick **Main contact**. Only one can be ticked. |
-| Reception: the main contact needs an email, because every message is emailed or copied to them. | Add an **Email** to the main contact. |
-| A contact has no name. Enter a name for every contact. | Find the person with no name and fill in **Name**, or remove them. |
-| Two contacts are called Sam. Give each a different name. | Rename one. |
-| …: the name is too long. Keep it to 255 characters or fewer. (It starts with the first 40 letters of the name, then "…".) | Shorten the name. |
-| Dana Reyes: the desk number needs to start with + and the country code, with no spaces, for example +61352468897. | Correct **Desk number**. The same message can name the mobile number. |
-| Dana Reyes: the mobile number +6140000010 is a digit short. An Australian number has 9 digits after +61, and this one has 8. | Correct **Mobile**. The same message can name the desk number, or say the number is too long. |
-| Dana Reyes: the email does not look like an email address. | Correct **Email**. |
-| Dana Reyes: calls ring their desk number, but none is entered. Enter it, or choose the other number. | Fill in that number, or change **Calls ring their**. |
-| Dana Reyes: their messages go by text, but no mobile is entered. Enter one, or send their messages another way. | Fill in **Mobile**, or change **Send their messages by**. |
-| Dana Reyes: their messages go by email, but no email is entered. Enter one, or send their messages another way. | Fill in **Email**, or change **Send their messages by**. |
-| Dana Reyes: enter both the time they are available from and the time they are available to, or leave both blank. | Fill in both **Available** times, or clear both. |
-| Dana Reyes: enter the times they are available in hours and minutes, for example 09:00. | Correct the **Available** times. |
-| Dana Reyes: choose whether calls ring their desk number or their mobile. | Choose under **Calls ring their**. |
-| Dana Reyes: choose what happens when a call is put through. | Choose under **When a call is put through**. |
-| Dana Reyes: choose how their messages are sent. | Choose under **Send their messages by**. |
+| Choose one contact as the main contact. Calls and messages for anyone not listed go there. | Open the right person, press **Details** and switch on **Main contact**. Only one person can have it: switching it on for one switches it off for the others. |
+| Reception: the main contact needs an email, because messages that are not clearly for anyone are emailed to them. | Open the main contact, press **Details** and fill in **Email**. |
+| A contact has no name. Enter a name for every contact. | Find the person with no name and, under **Details**, fill in **Name**, or remove them. |
+| Two contacts are called Sam. Give each a different name. | Rename one under **Details**. |
+| …: the name is too long. Keep it to 255 characters or fewer. (It starts with the first 40 letters of the name, then "…".) | Shorten the name under **Details**. |
+| Dana Reyes: the desk number needs to start with + and the country code, with no spaces, for example +61352468897. | Correct **Desk number** under **Details**. The same message can name the mobile number. |
+| Dana Reyes: the mobile number +6140000010 is a digit short. An Australian number has 9 digits after +61, and this one has 8. | Correct **Mobile** under **Details**. The same message can name the desk number, or say the number is too long. |
+| Dana Reyes: the email does not look like an email address. | Correct **Email** under **Details**. |
+| Dana Reyes: calls ring their desk number, but none is entered. Enter it, or choose the other number. | Fill in that number under **Details**, or change **Calls ring their** under **Calls and messages**. |
+| Dana Reyes: their messages go by text, but no mobile is entered. Enter one, or send their messages another way. | Fill in **Mobile** under **Details**, or change **Send their messages by** under **Calls and messages**. |
+| Dana Reyes: their messages go by email, but no email is entered. Enter one, or send their messages another way. | Fill in **Email** under **Details**, or change **Send their messages by** under **Calls and messages**. |
+| Dana Reyes: choose whether calls ring their desk number or their mobile. | Choose under **Calls ring their**, in **Calls and messages**. |
+| Dana Reyes: choose what happens when a call is put through. | Choose under **When a call is put through**, in **Calls and messages**. |
+| Dana Reyes: choose how their messages are sent. | Choose under **Send their messages by**, in **Calls and messages**. |
+| Dana Reyes: choose when calls are put through to them. | Press **Hours** and, under **Available**, choose **During opening hours** or **Their own hours**. |
+| Dana Reyes: on Monday, enter each time in hours and minutes, for example 09:00. | Press **Hours** and fill in both times on that day. The day's line also says "Fill in both times." |
+| Dana Reyes: on Monday, a finishing time must be later than its starting time. | Press **Hours** and correct that day's times. The day's line also says "The end must be after the start." |
+| Dana Reyes: their two sets of hours on Monday overlap. Make the first one end before the second one starts. | Press **Hours** and correct that day's times. The day's line also says "These two sets of hours overlap." |
+| Dana Reyes: Monday has more than two sets of hours. Keep it to two. | Press **Hours** and remove one set on that day with its ×. |
+| Dana Reyes: their hours were not saved properly. Set their hours again, then save. | Press **Hours** and set their hours again. The message can also name one day: "their hours on Monday were not saved properly. Set them again, then save." |
 | Dana Reyes: this contact was not saved properly. Remove it and add it again. | Remove the person and add them again. |
 | Two contacts were mixed up when saving. Remove the newer one and add it again. | As it says. |
 
-A problem with a person who has no name starts "A contact with no name:" instead of a name.
+A problem with a person who has no name starts "A contact with no name:" instead of a name. Any day of the week can be named where these examples say Monday.
+
+Under **Hours**, if **Their own hours** is chosen and every day is switched off, the box also says "Calls cannot be put through to them on any day." This is a reminder, not a problem: it does not stop going live.
 
 Problems with teams are shown in the box at the top of the card, not on the team's row:
 
@@ -103,18 +111,29 @@ See [People and teams](/receptionist/people-and-teams).
 
 | The message says | Kind | How to fix it |
 |---|---|---|
-| Add at least one set of opening hours. | Must fix | Open **Office hours** and add a line. |
-| Choose at least one day for each set of opening hours. | Must fix | Tick a day on each line, or remove the empty line. |
-| Enter each opening and closing time in hours and minutes, for example 09:00. | Must fix | Correct the times. |
-| A closing time must be later than its opening time. | Must fix | Correct the times. |
-| The public holiday "…" is not a date. Remove it and add it again. | Must fix | Under **Public holidays**, remove that date with its × and add it again. |
+| Add at least one set of opening hours. | Must fix | Open **Office hours** and switch on at least one day. |
+| Enter each opening and closing time in hours and minutes, for example 09:00. | Must fix | Open **Office hours** and fill in both times on each day that is switched on. The day's line also says "Fill in both times." |
+| A closing time must be later than its opening time. | Must fix | Open **Office hours** and correct the times. The day's line also says "The end must be after the start." |
+| Monday's two sets of opening hours overlap. Make the first one close before the second one opens. | Must fix | Open **Office hours** and correct that day's times. The day's line also says "These two sets of hours overlap." |
+| Monday has more than two sets of opening hours. Keep it to two, for example one before lunch and one after. | Must fix | Open **Office hours** and remove a set on that day with its ×. The day's line also says "A day can have at most two sets of hours. Remove one." |
+| The closure "Christmas shutdown" ends before it starts. Make its last day the same as its first day or later. | Must fix | Open **Closed dates**, remove it with its × and add it again with the right **First day** and **Last day**. |
+| The closure "Christmas shutdown" needs a first and a last day. Remove it and add it again. | Must fix | Open **Closed dates**, remove it with its × and add it again. |
+| The closure "Christmas shutdown": choose whether it is a public holiday or another kind of closure. | Must fix | Open **Closed dates**, remove it and add it again, choosing under **What kind of day**. |
+| The closure "Christmas shutdown" has a name that was not saved properly. Type it again. | Must fix | Open **Closed dates**, remove it and add it again with its **Name**. |
+| The name of the closure "…" is too long. Keep it to 255 characters or fewer. (It shows the first 40 letters of the name, then "…".) | Must fix | Open **Closed dates**, remove it and add it again with a shorter **Name**. |
+| One of the closed dates was not saved properly. Remove it and add it again. | Must fix | Open **Closed dates**, remove the one that looks wrong and add it again. |
+| The closed dates were not saved properly. Open Opening hours, set them again, then save. | Must fix | Open **Closed dates** and add your dates again. |
 | During office hours, "Put every call straight through": choose the contact. | Must fix | Open **During office hours** and choose a person under **Put every call through to**. |
-| During office hours, "Put every call straight through": open Dana Reyes under Contacts and set "When a call is put through" to "Cold Transfer - Caller is transferred unannounced". | Must fix | "Contacts" here means **People and teams**. Open that person there and, under **When a call is put through**, choose **Cold Transfer - Caller is transferred unannounced**. |
+| During office hours, "Put every call straight through": open Dana Reyes under Contacts and set "When a call is put through" to "Cold Transfer - Caller is transferred unannounced". | Must fix | "Contacts" here means **People and teams**. Open that person there, press **Calls and messages** and, under **When a call is put through**, choose **Cold Transfer**. |
 | During office hours, "Put every call straight through": the name Dana is also part of Dana Reyes, so the receptionist cannot tell them apart. Rename one of them. | Must fix | Rename one so neither name is part of the other. |
-| During office hours, "Put every call straight through": Dana Reyes only takes calls 09:00 to 16:00, but the office is open 09:00 to 17:00. Outside Dana Reyes's hours the call is not put through | Worth a look | Widen the person's **Available** times, or choose someone else. |
+| During office hours, "Put every call straight through": Dana Reyes's own hours do not cover all of the opening hours on Monday and Friday. Outside Dana Reyes's hours the call is not put through. | Worth a look | Open that person on **People and teams**, press **Hours** and widen their hours on the days named, or choose **During opening hours**. Or choose someone else under **Put every call through to**. |
 | Putting every call straight through is not available for this receptionist. Choose another option for office hours. | Must fix | Choose **The receptionist answers the call**. |
 | Choose what happens during office hours. | Must fix | Open **During office hours** and choose. |
 | A choice saved for this receptionist is no longer offered. Open this card, choose again, then save. | Must fix | Open the row with the message and choose again. This can also show on **Call recording**. |
+
+Problems with the opening hours show on the **Office hours** row, and problems with closed dates on the **Closed dates** row. A closure with no name is named by its first day instead, such as "The closure starting 2026-12-25", or "The closure with no name". Any day of the week can be named where these examples say Monday.
+
+In the **Closed dates** list itself, a date can also carry the note "This is not a real date. Remove it and add it again." Remove it with its × and add it again. "These dates have passed." is only a note: nothing needs fixing.
 
 See [Opening hours](/receptionist/opening-hours).
 
@@ -127,7 +146,7 @@ See [Opening hours](/receptionist/opening-hours).
 | The greeting must be on one line, with no line breaks. | Must fix | Remove the line breaks. |
 | The greeting has brackets that cannot be used. Only `{firm}`, `{persona}` and `{hours}` can be used in curly brackets. | Must fix | Remove the doubled brackets (two curly or two square brackets together). |
 | The greeting has `{name}`, which cannot be filled in. Only `{firm}`, `{persona}` and `{hours}` can be used in curly brackets. | Must fix | Use one of the three short codes the message names, or remove it. |
-| The closed greeting asks a question, but with "Say the greeting, then end the call" chosen the receptionist does not listen for an answer. | Worth a look | Reword the greeting without a question, or change the choice on **Opening hours**. The holiday greeting can show the same. |
+| The closed greeting asks a question, but with "Say the greeting, then end the call" chosen the receptionist does not listen for an answer. | Worth a look | Reword the greeting without a question, or change the choice on **Opening hours**. The holiday greeting can show the same. So can the open-office greeting, as "The greeting asks a question, but with "Put every call straight through" chosen the receptionist does not listen for an answer." |
 | The closed greeting does not say when the office is open. Add `{hours}` where the opening hours should be said. | Worth a look | Type the short code `{hours}` into your greeting where the hours should be said. The holiday greeting can show the same. |
 | The greeting does not end with a question, so callers may wait for the receptionist to carry on. | Worth a look | End the open-office greeting with a question, such as "How can I help you today?" |
 

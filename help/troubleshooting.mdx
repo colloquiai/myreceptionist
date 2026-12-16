@@ -8,7 +8,7 @@ This page starts from what you notice, such as callers not being put through or 
 Two checks solve many problems, so try them first:
 
 - **Is the receptionist live, with your latest changes?** Open the receptionist's page. The tag beside its name should say **Live**, and the Go live bar should say "Live. Callers hear the latest version." If the bar says "You have changes that are not live yet.", callers are still hearing the older version. See [Go live](/receptionist/go-live).
-- **Is the timezone right?** On the **Your business** card, check **Timezone**. Office hours, public holidays and each person's hours all go by it. See [Your business](/receptionist/your-business).
+- **Is the timezone right?** On the **Your business** card, check **Timezone**. Office hours, closed dates and each person's hours all go by it. See [Your business](/receptionist/your-business).
 
 ## Find your problem
 
@@ -54,15 +54,15 @@ Two checks solve many problems, so try them first:
 
 ## Callers are not being put through
 
-**1. The office was closed.** The receptionist puts calls through only during office hours. Outside them, and on public holidays, a caller who asks to be put through hears "I'm sorry, I can't put you through while the office is closed. Would you like to leave a message?"
+**1. The office was closed.** The receptionist puts calls through only during office hours. Outside them, and on your closed dates, a caller who asks to be put through hears "I'm sorry, I can't put you through while the office is closed. Would you like to leave a message?"
 
-- Check: the **Office hours** and **Public holidays** rows on the **Opening hours** card, and the **Timezone** on the **Your business** card.
+- Check: the **Office hours** and **Closed dates** rows on the **Opening hours** card, and the **Timezone** on the **Your business** card.
 - Fix: see [The receptionist said the office was closed when it was open](#the-receptionist-said-the-office-was-closed-when-it-was-open) below.
 
-**2. The person's own hours had ended.** Each person has **Available** times. Outside them, calls are not put through to that person, even when the office is open.
+**2. The person's own hours had ended.** A person set to **Their own hours** takes calls only on the days and times set for them. Outside them, calls are not put through to that person, even when the office is open.
 
-- Check: on the **People and teams** card, open the person and look at **Available**. The short line under their name also shows their hours, for example "09:00 to 17:00".
-- Fix: widen the times, or clear both times so they take calls at any time. See [People and teams](/receptionist/people-and-teams).
+- Check: on the **People and teams** card, open the person and press **Hours**. The short line under their name also says which they have: "when you are open", or "own hours" and how many days a week.
+- Fix: widen their times, switch on the missing day, or choose **During opening hours** so they take calls whenever you are open. See [People and teams](/receptionist/people-and-teams).
 
 **3. The call rang the wrong phone, or nobody answered.** If a call is put through but not taken, the caller hears "I wasn't able to put you through." and is offered a message or someone else.
 
@@ -74,33 +74,33 @@ Two checks solve many problems, so try them first:
 - Check: is the person the caller asked for on the **People and teams** card, under the name callers use? Is a team's **What it covers** clear?
 - Fix: add the person, or add a team for that kind of call. Add names that are easy to mishear to **Words to listen for** on the **What it says** card. See [What it says](/receptionist/what-it-says).
 
-**5. Every call goes to one person.** If **During office hours** is set to **Put every call straight through**, every call during office hours goes to the one person chosen, with nothing asked. If that person does not take it, or it is outside their **Available** times, the caller is offered a message and nobody else is tried.
+**5. Every call goes to one person.** If **During office hours** is set to **Put every call straight through**, every call during office hours goes to the one person chosen, with nothing asked. If that person does not take it, or it is outside their own hours, the caller is offered a message and nobody else is tried.
 
 - Check: the **During office hours** row on the **Opening hours** card. An amber warning on that row means the person's hours do not cover all your office hours.
-- Fix: widen the person's **Available** times, choose someone else, or choose **The receptionist answers the call**. See [Opening hours](/receptionist/opening-hours).
+- Fix: open the person, press **Hours** and widen their hours, choose someone else, or choose **The receptionist answers the call**. See [Opening hours](/receptionist/opening-hours).
 
 **6. The change is not live yet.** A person you added, or a number you corrected, is not used on calls until you press **Publish changes**. See [My changes are not being heard on calls](#my-changes-are-not-being-heard-on-calls).
 
 ## The receptionist said the office was closed when it was open
 
-At the start of every call the receptionist checks the day, date and time in your timezone. It then picks the greeting: public holiday, closed or open. See [Closed and public holidays](/on-a-call/closed-and-public-holidays).
+At the start of every call the receptionist checks your office hours and closed dates, in your timezone. It then picks the greeting: public holiday, closed or open. See [Closed and public holidays](/on-a-call/closed-and-public-holidays).
 
 **1. The timezone is wrong.** If it is set to another city, your hours are counted in that city's time.
 
 - Check: **Timezone** on the **Your business** card. A new receptionist starts on **Australia/Sydney**, which is wrong for a business in Perth or Adelaide, for example.
 - Fix: choose your own timezone, then press **Publish changes**. See [Your business](/receptionist/your-business).
 
-**2. The office hours are not what you meant.** A day may not be ticked, or a time may be wrong, for example a closing time of 15:00 instead of 17:00.
+**2. The office hours are not what you meant.** A day may be switched off, or a time may be wrong, for example a closing time of 15:00 instead of 17:00.
 
-- Check: open **Office hours** on the **Opening hours** card. Read **How the receptionist says it**: it is written from your hours, so it shows what the receptionist believes. Check every line, including any second line for a lunch break or a Saturday.
+- Check: open **Office hours** on the **Opening hours** card. Read **How the receptionist says it**: it is written from your hours, so it shows what the receptionist believes. Check every day, including any second set of hours after a lunch break.
 - Fix: correct the days and times, then press **Publish changes**. See [Opening hours](/receptionist/opening-hours).
 
-**3. Today is in the public holidays list.** Only the exact dates in the list count. A date added by mistake, or for the wrong year, makes the receptionist say you are closed for the holiday.
+**3. Today is in the closed dates list.** Only the exact dates in the list count. A date added by mistake, or for the wrong year, makes the receptionist say you are closed.
 
-- Check: the **Public holidays** row on the **Opening hours** card.
-- Fix: remove the date with its ×, then press **Publish changes**.
+- Check: the **Closed dates** row on the **Opening hours** card.
+- Fix: open **Closed dates**, remove the date, then press **Publish changes**.
 
-**4. The call came in just before or after a change of hours.** The receptionist checks the time once, when it answers. A call answered at 4:59 pm is treated as open for the rest of the call.
+**4. The call came in just before or after a change of hours.** The greeting is chosen when the receptionist answers. A call answered at 4:59 pm gets the open greeting, and one answered a minute after you close gets the closed greeting.
 
 **5. The hours were changed but not published.** Callers hear the hours that last went live. See [My changes are not being heard on calls](#my-changes-are-not-being-heard-on-calls).
 
@@ -118,7 +118,7 @@ First open the call on the **Calls** page. **What happened** and **What the rece
 **2. It went to the main contact.** A message goes to the person the receptionist last tried to put the caller through to. If it tried nobody, for example because the office was closed or the caller asked straight away to leave a message, the message is emailed to the main contact, with the name of the person the caller asked for in it.
 
 - Check: who is tagged **Main contact** on the **People and teams** card, and look in their email.
-- Fix: nothing is wrong. If the wrong person is the main contact, open the right person and tick **Main contact**.
+- Fix: nothing is wrong. If the wrong person is the main contact, open the right person and switch on **Main contact**, under **Details**.
 
 **3. It went by text, not email, or the other way round.** Each person's **Send their messages by** decides. With **Email the main contact instead**, their messages go to the main contact and not to them.
 
@@ -130,7 +130,7 @@ First open the call on the **Calls** page. **What happened** and **What the rece
 - Check: the person's **Email** and **Mobile** on the **People and teams** card.
 - Fix: correct them, then press **Publish changes**.
 
-**5. A text was expected at the main contact.** Messages sent to a person by text are not copied to the main contact. Only emailed messages are.
+**5. A copy was expected at the main contact.** A message for a person who gets their own messages, by text or by email, goes to that person only. The main contact gets messages for nobody in particular, and messages for anyone set to **Email the main contact instead**.
 
 **6. The message could not be sent.** If **What the receptionist did** says "The message could not be sent by email" or "The message could not be sent by text", the caller was told "I'm sorry, I'm having trouble getting your message through right now. Please call back during business hours." The message was not delivered. Read the caller's details in the **Conversation** and contact support.
 
@@ -253,6 +253,8 @@ When **Go live** is refused, a message box above the Go live bar says why. Nothi
 
 If the page says "Call history is not available right now. Try again in a few minutes.", wait and reload the page. See [Call history](/calls/call-history).
 
+The **Analytics** page counts each day once it is over, so a call from today is not in its numbers until tomorrow. See [Analytics](/calls/analytics#how-fresh-the-numbers-are).
+
 ## I cannot see Billing, a button or a receptionist
 
 What you see depends on your role in the workspace: **Owner**, **Staff** or **Customer**. See [People and roles](/workspace/people-and-roles).
@@ -261,6 +263,8 @@ What you see depends on your role in the workspace: **Owner**, **Staff** or **Cu
 |---|---|---|
 | **Billing** or **Settings** in the side menu | Only an Owner sees them. If you open their address, you see "There is nothing at this address." | Ask an Owner of the workspace. |
 | **Calls** in the side menu | Call history has not been set up for your workspace. | Contact support. |
+| **Analytics** in the side menu | Call history has not been set up for your workspace. | Contact support. |
+| A receptionist on the **Analytics** page | Someone with the Customer role sees the numbers of their own receptionists only. | Ask the Owner to tick the receptionist for you. See [Access and locks](/workspace/access-and-locks). |
 | **Workspaces** in the side menu | It shows only when you belong to more than one workspace. | Nothing to do. See [Several workspaces](/workspace/several-workspaces). |
 | A receptionist in the list | A filter is on (**Live** or **Needs attention**), the search box has words in it, or it is deleted and hidden. Someone with the Customer role sees only the receptionists ticked for them. You may also be in another workspace. | Choose **All** and clear the search. Click **show** under the list for deleted ones. Ask the Owner to tick the receptionist for you. |
 | **New receptionist** | The Customer role cannot add receptionists. | Ask the Owner. |

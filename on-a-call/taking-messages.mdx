@@ -20,14 +20,25 @@ If you chose **Say the greeting, then end the call** for calls outside office ho
 The receptionist collects three things, one question at a time:
 
 1. **The caller's name.** If they gave it earlier in the call, it does not ask again.
-2. **A number to call them back on.** It always asks for the best number to call them back on. It does not use the number the caller is ringing from, even if they say "this one": it asks them to say the number. Then it reads the number back one digit at a time and asks them to confirm it.
+2. **A number to call them back on.** See [The callback number](#the-callback-number) below.
 3. **The message.** If they said it earlier in the call, it does not ask again.
 
 It asks for each thing at most twice. If the caller still does not give their name, the message goes without one. If they do not give a message, the message is "please call back".
 
+### The callback number
+
+When the receptionist can see the number the caller is ringing from, it first asks:
+
+> "Is the number you're calling from the best one to call you back on?"
+
+It does not read that number out.
+
+- **If the caller says yes**, that number is kept. The receptionist does not ask them to say it. The caller hears it when the details are read back at the end.
+- **If the caller says no, or the number is hidden or not known**, the receptionist asks "What's the best number to call you back on?" If the caller says "this one", it asks them to say the number. Once they give it, it reads the number back one digit at a time and asks them to confirm it.
+
 ### No number, no message
 
-The receptionist will not take a message without a callback number. If the caller cannot or will not give one, it says:
+The receptionist will not take a message without a callback number. If the caller cannot or will not give one, or still has not given one after being asked twice, it says:
 
 > "I'm sorry, I can't take a message without a number for the team to call you back on. Please call again when you have one, or during office hours."
 
@@ -48,11 +59,13 @@ Where the message goes depends on who the receptionist last tried to put the cal
 | The caller was trying to reach | The message goes |
 |---|---|
 | A person set to **Text to their mobile** | By text to that person's mobile |
-| A person set to **Email to their inbox** | By email to that person, with a copy to your main contact |
+| A person set to **Email to their inbox** | By email to that person |
 | A person set to **Email the main contact instead** | By email to your main contact |
 | Nobody yet (for example, the caller asked to leave a message straight away, or the office was closed) | By email to your main contact |
 
 "Trying to reach" means someone the receptionist actually tried to put the call through to, for example a person who was not available or did not answer. A person the caller only named, such as when the office was closed, does not count: that message goes to the main contact, with the person's name in it.
+
+A message for a person goes to that person only. It is not copied to your main contact.
 
 <Frame>
   <img src="/images/on-a-call/send-their-messages-by.png" alt="&quot;Send their messages by&quot; with three choices: Text to their mobile, Email to their inbox and Email the main contact instead." />
@@ -62,21 +75,26 @@ Where the message goes depends on who the receptionist last tried to put the cal
 
 ### An email
 
-The subject is "Message for" the person's name, "from" the caller's name, for example "Message for Dr Patel from Sam Lee". The email lists:
+The subject is "Message for" the person's name, "from" the caller's name, for example "Message for Dr Patel from Sam Lee".
 
-- **Message for**: the person the message is for. When it goes to the main contact because the caller was not put through to anyone, this is who the caller asked for, or "the team" if they named nobody.
+The email comes under the My Receptionist name, with each part of the message in its own box:
+
 - **Caller name**: the name the caller gave, or "not given".
-- **Callback number**: the number the caller said and confirmed.
-- **Called from**: the number the caller rang from.
+- **Callback number**: the number the caller agreed or said and confirmed, written without spaces, for example 0412345678.
+- **Message for**: the person the message is for. When it goes to the main contact because the caller was not put through to anyone, this is who the caller asked for, or "the team" if they named nobody.
 - **Message**: the message, in the caller's words.
+
+<Frame>
+  <img src="/images/on-a-call/message-email.png" alt="A message email under the My Receptionist name: a message for Dana Reyes from Sam Carter, with boxes for Caller name, Callback number, Message for and Message." />
+</Frame>
 
 ### A text
 
 A text looks like this:
 
-> Message for Dr Patel from Sam Lee. Callback number: 0 4 1 2 3 4 5 6 7 8. Message: please call me about my invoice (taken by Ava, Bayside Dental)
+> Message for Dr Patel from Sam Lee. Callback number: 0412345678. Message: please call me about my invoice (taken by Ava, Bayside Dental)
 
-"Ava" is the **Receptionist's name** and "Bayside Dental" is the **Business name**. A text does not include the number the caller rang from, and it is not copied to the main contact.
+"Ava" is the **Receptionist's name** and "Bayside Dental" is the **Business name**. A text goes to the person's mobile only. It is not copied to the main contact.
 
 ## What the caller hears at the end
 
@@ -90,14 +108,17 @@ If the message could not be sent, the caller hears this, then the goodbye:
 > "I'm sorry, I'm having trouble getting your message through right now. Please call back during business hours."
 
 <Warning>
-Your main contact must have an email address. Messages that go to the main contact, and copies of emailed messages, are sent to it.
+Your main contact must have an email address. Messages that are not for a particular person, and messages for people set to **Email the main contact instead**, are sent to it.
 </Warning>
 
 ## Common questions
 
 <AccordionGroup>
-  <Accordion title="Why does the receptionist ask for a number when it can see the caller's number?">
-    It is told always to ask, so the person calling back has the number the caller wants to be reached on. The number they rang from is still included in an emailed message, as **Called from**.
+  <Accordion title="Does the receptionist use the number the caller is ringing from?">
+    Only if the caller says it is the best number to call them back on. If they say no, or the number is hidden, the receptionist asks for one. The message gives only the callback number, not the number the caller rang from.
+  </Accordion>
+  <Accordion title="Is a message for one person also sent to the main contact?">
+    No. A message for a person goes only to that person, by text or email as set under **Send their messages by**. The main contact gets messages that are not for anyone in particular, and messages for people set to **Email the main contact instead**.
   </Accordion>
   <Accordion title="Does the person get a copy of the recording?">
     No. The message contains only the details listed above. Recordings and transcripts are on the [Calls](/calls/call-history) page.

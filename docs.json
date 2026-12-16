@@ -50,7 +50,8 @@
       {
         "group": "Calls",
         "pages": [
-          "calls/call-history"
+          "calls/call-history",
+          "calls/analytics"
         ]
       },
       {
@@ -67,6 +68,7 @@
           "workspace/people-and-roles",
           "workspace/access-and-locks",
           "workspace/branding",
+          "workspace/your-own-numbers",
           "workspace/several-workspaces"
         ]
       },

@@ -40,7 +40,7 @@ The first row of the file must name the columns. Only **name** is required. Capi
 | phone_number (or desk_number) | Their desk number, starting with + and the country code, like +61352468897. Spaces, brackets, dots and dashes are taken out for you. |
 | mobile_number (or mobile) | Their mobile, the same way. |
 | email_address (or email) | Their email address. |
-| availability_start (or available_from) | When calls can start being put through to them, such as 09:00. 9:00, 5pm and 5:30 PM also work. |
+| availability_start (or available_from) | For a person with hours of their own: when calls can start being put through to them, such as 09:00. 9:00, 5pm and 5:30 PM also work. See [The two hours columns](#the-two-hours-columns). |
 | availability_end (or available_to) | When that stops, such as 17:00. |
 | transfer_type | warm (introduce the caller first) or cold (put straight through). |
 | transfer_number_type | phone_number (ring their desk number) or mobile_number (ring their mobile). |
@@ -70,9 +70,19 @@ A row whose name matches someone already there (capital letters do not matter) u
 - A box holding just a **dash** (-) clears that detail.
 - In the department column, a name replaces the teams that person was in. A dash takes them out of every team. An empty box leaves their teams alone.
 
-Unless the file says otherwise, a new person from the file is introduced before the call is put through, their messages go to the main contact only, and their hours run from your earliest opening time to your latest closing time. Someone with only a mobile is rung on their mobile.
+Unless the file says otherwise, a new person from the file is introduced before the call is put through, their messages go to the main contact only, and calls are put through to them whenever you are open. Someone with only a mobile is rung on their mobile.
 
 Nobody is removed by an import. People not in the file stay as they are.
+
+### The two hours columns
+
+The two hours columns work as a pair.
+
+- **Both filled in** gives the person hours of their own, the same every day. For different hours on different days, open the person afterwards and press **Hours**. See [People and teams](/receptionist/people-and-teams#hours).
+- **Both empty** on a new person means calls are put through whenever you are open. On someone already there, their hours are left as they are.
+- **A dash (-) in both** changes someone back to being put through whenever you are open.
+
+Fill in both or neither, and the second time must be later than the first.
 
 ## A good file
 
@@ -110,6 +120,8 @@ If anything in the file is wrong, nothing at all is imported. The message lists 
 | Row 2: phone_number “61400000003” must start with + and the country code, like +61352468897. If a spreadsheet removed the +, set that column to Text and type it again. | Add + and the country code. The second sentence shows when the number looks as if a spreadsheet took the + off. |
 | Row 2: email “sam@example” is not an email address. | Correct the email. |
 | Row 2: available_from “9.30” is not a time. Write it like 09:00 or 17:30. | Write the time with a colon. |
+| Row 2: Fill in both available_from and available_to, or leave both empty. | One of the two hours columns is filled in and the other is not. Fill in both, or clear both. |
+| Row 2: available_to must be later than available_from. | Swap or correct the two times. |
 | Row 2: transfer_type “maybe” must be warm or cold. | Use one of the words listed in the message. |
 | The file has no contacts in it, only the first row. | Add at least one person under the column names. ("Contacts" here means people.) |
 | The file has 250 contacts. The most that can be imported at once is 200. | Split the file into two and import each. |
@@ -124,6 +136,6 @@ If anything in the file is wrong, nothing at all is imported. The message lists 
     No. Teams must be added on the page with **Add a team**. The file can then put people into them through the department column.
   </Accordion>
   <Accordion title="I imported the wrong file. Can I undo it?">
-    There is no undo. Remove the people you did not want, or correct them, in their panels. Nothing reaches callers until you press **Go live** or **Publish changes**.
+    There is no undo. Remove the people you did not want, or correct them, by opening each one. Nothing reaches callers until you press **Go live** or **Publish changes**.
   </Accordion>
 </AccordionGroup>

@@ -9,12 +9,12 @@ For most of the call the receptionist replies in its own words, following the wa
 
 ## Before the receptionist speaks
 
-As soon as a call comes in, the receptionist checks the time and date where your business is. It uses the **Timezone** on the [Your business](/receptionist/your-business) card. Then it picks the greeting:
+As soon as a call comes in, the receptionist checks your **Office hours** and **Closed dates** on the [Opening hours](/receptionist/opening-hours) card, in the **Timezone** on the [Your business](/receptionist/your-business) card. Then it picks the greeting:
 
 | When the call comes in | What the caller hears first |
 |---|---|
-| A date in your **Public holidays** list | The public holiday greeting |
-| Outside your **Office hours** | The closed greeting |
+| A closed date marked **Public holiday** | The public holiday greeting |
+| Outside your **Office hours**, or a closed date marked **Other closure** | The closed greeting |
 | During your **Office hours** | The open greeting |
 
 The rest of this page is about a call during office hours. For the other two, see [Closed and public holidays](/on-a-call/closed-and-public-holidays).
@@ -43,7 +43,7 @@ After the greeting, the caller says why they are ringing. The receptionist liste
 
 - **A question**, such as "Are you open on Saturdays?" It answers from what it knows about your business. See [Answering questions](/on-a-call/answering-questions).
 - **A person or a team**, such as "Can I speak to Dr Patel?" or just "Accounts, please". It puts the call through.
-- **Something they need help with**, such as "I've chipped a tooth". It does not answer this or list your services. It puts the call through.
+- **Something they need help with**, such as "I've chipped a tooth". It does not answer this or list your services. It asks for anything it still needs, then puts the call through.
 - **A message**, such as "Can someone call me back?" It takes a message. This wins over everything else, even if the caller also names a person.
 - **Nothing more**, such as "No, that's all". It says goodbye and ends the call.
 
@@ -51,11 +51,16 @@ The examples you write in **What callers usually need help with** on the [Your b
 
 ## Asking who is calling
 
-Before it puts a call through, the receptionist asks:
+Before it puts a call through, the receptionist asks only for what the caller has not already said:
 
-> "Can I get your name and what the call is about?"
+| The caller has already said | The receptionist asks |
+|---|---|
+| Neither their name nor what the call is about | "Can I get your name and what the call is about?" |
+| What the call is about, but not their name | "Can I get your name, please?" |
+| Their name, but not what the call is about | "Can I ask what the call is about?" |
+| Both | Nothing. It puts the call through straight away. |
 
-It skips this question when the caller gives both while asking to be put through, for example "Hi, it's Sam Lee about my appointment. Can I speak to Dr Patel?"
+For example, "Hi, it's Sam Lee about my appointment. Can I speak to Dr Patel?" is put through with nothing asked. "I've chipped a tooth" gets "Can I get your name, please?"
 
 It then puts the call through, whatever the answer. If the caller asks for someone the receptionist cannot match, or it cannot tell who they want, the call goes to your main contact. See [Putting calls through](/on-a-call/putting-calls-through).
 
@@ -66,7 +71,7 @@ The receptionist is asked to:
 - keep its replies short and clear, and avoid long lists;
 - ask one question at a time;
 - never ask the same question a third time. If it still has no answer after asking a second time in different words, it moves on, or offers to take a message or put the caller through;
-- if the caller says the same thing twice, say "I'm having trouble with that. Would you like me to put you through to someone, or leave a message?";
+- if the caller asks for the same thing a third time, say "I'm having trouble with that. Would you like me to put you through to someone, or leave a message?";
 - say it is a virtual assistant if a caller sincerely asks whether it is an AI.
 
 ## How the call ends
@@ -120,7 +125,7 @@ These show the shape of a call. Apart from the fixed lines, the receptionist's e
     Yes. Just before it connects the caller, it says "Thanks, I'll transfer you now." With **Put every call straight through**, the greeting itself says so instead.
   </Accordion>
   <Accordion title="Will it ask for the caller's name twice?">
-    It can. It asks for the name and reason each time it gets ready to put the call through, unless the caller gives both in the same breath as asking. If the first person cannot take the call and the caller names someone else, it tries them without asking again.
+    Usually not. It asks only for what the caller has not already said. If the first person cannot take the call and the caller names someone else, it tries them without asking again. It can ask again in one case: a caller who starts leaving a message and then asks to be put through instead is asked for both their name and what the call is about.
   </Accordion>
   <Accordion title="Can I change what the receptionist says?">
     You can change the greetings and the goodbye on the [What it says](/receptionist/what-it-says) card. The other lines on these pages are standard and cannot be changed.
