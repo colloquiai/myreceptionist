@@ -10,7 +10,7 @@ The card's line reads "Where it finds answers to callers' questions: services, l
 A knowledge base is optional. Without one, the receptionist cannot answer general questions, but it still takes messages and puts calls through. How the receptionist uses it on a call is in [Answering questions](/on-a-call/answering-questions).
 
 <Frame>
-  <img src="/images/receptionist/what-it-knows-card.png" alt="The What it knows card: the Knowledge base row says Harbour Plumbing and the What is in it row lists the website and price-list.pdf." />
+  <img src="/images/receptionist/what-it-knows-card.png" alt="The What it knows card: the Knowledge base row says Harbour Plumbing and the What is in it row lists the number of pages from the website, then price-list.pdf." />
 </Frame>
 
 ## The card
@@ -18,7 +18,7 @@ A knowledge base is optional. Without one, the receptionist cannot answer genera
 The card has up to two rows:
 
 - **Knowledge base**: the name of the one this receptionist uses, or "None chosen". While items are still being read it says so, such as "Bayside Dental · reading 2 items". An empty one shows, for example, "Bayside Dental · nothing in it yet". If something could not be read it says, for example, "1 item could not be read".
-- **What is in it**: the websites and files in it. An item still being read has "(still being read)" after it, and one that failed has "(could not be read)". An empty one says "Nothing in it yet. Add a website or upload files."
+- **What is in it**: the websites and files in it. A website shows how many of its pages are in the knowledge base, for example "3 pages from https://harbourplumbing.example". Only those pages are in it, not the whole website. An item still being read has "(still being read)" after it, and one that failed has "(could not be read)". An empty one says "Nothing in it yet. Add a website or upload files."
 
 Press either row to open the panel.
 
@@ -46,7 +46,7 @@ A knowledge base can be shared by more than one receptionist. Anything you add o
 </Warning>
 
 <Frame>
-  <img src="/images/receptionist/what-it-knows-panel.png" alt="The What it knows panel with the Harbour Plumbing knowledge base chosen: the website marked Being read, price-list.pdf marked Ready, and the Add a website and Upload files buttons." />
+  <img src="/images/receptionist/what-it-knows-panel.png" alt="The What it knows panel with the Harbour Plumbing knowledge base chosen: the table headed What is in it and Has it been read?, the website marked Being read, price-list.pdf marked Ready, the note &quot;1 item is still being read.&quot;, and the Add a website and Upload files buttons." />
 </Frame>
 
 ## Add website pages
@@ -69,6 +69,18 @@ A knowledge base can be shared by more than one receptionist. Anything you add o
   </Step>
 </Steps>
 
+Only the pages you tick go into the knowledge base. To add more pages from the same website later, press **Add a website** again and type the same address. Pages already in the knowledge base are marked **Already added** and cannot be ticked again, so no page goes in twice. The line above the list ends by saying how many, for example "3 are already in the knowledge base."
+
+<Frame>
+  <img src="/images/receptionist/kb-more-pages.png" alt="The Add a website box with the website address filled in, and a list of pages, some ticked and some marked Already added." />
+</Frame>
+
+If you made the receptionist from your website, the **Add more pages** button on the amber box opens this same box with your website already filled in. See [Create a receptionist](/receptionist/create#add-the-rest-of-your-website).
+
+<Note>
+When you add pages to a knowledge base that already exists, the message after **Add** may end with a line saying that "keep up to date" was not turned on for this website, so it is read once only. The website's row in the table then says **read once**: those pages are not read again when your website changes.
+</Note>
+
 What the box can say after **Find pages**:
 
 - "Found 24 pages. Untick any the receptionist should not read." With more than 100, it adds "(the site has more; these are the first 100)".
@@ -78,7 +90,7 @@ What the box can say after **Find pages**:
 If you press **Add** with no address typed, the box says "Type the website address, then press Find pages." If you typed an address but did not press **Find pages**, pressing **Add** looks for the pages first so you can choose them. With every page unticked, it says "Tick at least one page."
 
 <Frame>
-  <img src="/images/receptionist/add-a-website.png" alt="The Add a website box after Find pages: seven pages found, all ticked, the Tick all · Untick all links, and Keep up to date ticked." />
+  <img src="/images/receptionist/add-a-website.png" alt="The Add a website box after Find pages: seven pages found, three of them marked Already added and the rest ticked, the Tick all · Untick all links, and Keep up to date ticked with its line underneath." />
 </Frame>
 
 ## Upload files
@@ -122,8 +134,11 @@ With the **Customer** role you cannot choose or make a knowledge base. If none i
   <Accordion title="How long does reading take?">
     The page does not give a time. The list updates by itself, so you can leave the panel open or come back later.
   </Accordion>
+  <Accordion title="Is my whole website in the knowledge base?">
+    Only the pages you ticked. The **What is in it** row says how many, for example "3 pages from https://harbourplumbing.example". If the answer to a question is only on a page that is not in it, the receptionist cannot give that answer. Add that page with **Add a website**.
+  </Accordion>
   <Accordion title="I changed my website. Do I need to add it again?">
-    Not if **Keep up to date** was ticked when you added it: the row says "kept up to date". If it says "read once", remove it and add it again.
+    Not if its row in the table says "kept up to date". If it says "read once", remove it and add it again. Ticking **Keep up to date** is not always enough: see the note under [Add website pages](#add-website-pages).
   </Accordion>
   <Accordion title="Do I need a knowledge base?">
     No. Without one the receptionist still takes messages and puts calls through. It just cannot answer general questions.

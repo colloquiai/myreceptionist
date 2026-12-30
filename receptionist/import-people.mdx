@@ -27,7 +27,7 @@ The import is only on the **People and teams** page, not on the card on the rece
 </Steps>
 
 <Frame>
-  <img src="/images/receptionist/people-page-buttons.png" alt="The buttons at the top right of the People and teams page: Add a person, Add a team, Import from a CSV file and Download a sample file." />
+  <img src="/images/receptionist/people-page-buttons.png" alt="The buttons at the top right of the People and teams page: Add a person, Add what callers ask about, Import from a CSV file and Download a sample file." />
 </Frame>
 
 ## The columns
@@ -46,7 +46,7 @@ The first row of the file must name the columns. Only **name** is required. Capi
 | transfer_number_type | phone_number (ring their desk number) or mobile_number (ring their mobile). |
 | preferred_messaging_platform | mobile_number (messages by text) or email_address (messages by email). For a new person, leave it empty to send their messages to the main contact only. |
 | description (or what_they_do) | A note on their role, for you. |
-| department | The team or teams they are in, by name ("department" is the file's word for a team). Separate several with a semicolon. The teams must already exist. |
+| department | The rows under **Who takes which calls** that this person takes, each by the name in its **What callers call this** box ("department" is the file's word for one of these rows). Separate several with a semicolon. The rows must already exist. |
 
 Any other column is ignored, and the message after the import lists it under "Columns not used:".
 
@@ -68,7 +68,7 @@ A row whose name matches someone already there (capital letters do not matter) u
 
 - An **empty box** leaves that detail as it is.
 - A box holding just a **dash** (-) clears that detail.
-- In the department column, a name replaces the teams that person was in. A dash takes them out of every team. An empty box leaves their teams alone.
+- In the department column, a name replaces the rows that person was chosen for. A dash takes them off every row. An empty box leaves their rows alone.
 
 Unless the file says otherwise, a new person from the file is introduced before the call is put through, their messages go to the main contact only, and calls are put through to them whenever you are open. Someone with only a mobile is rung on their mobile.
 
@@ -98,7 +98,7 @@ Here "contacts" means people. They are saved straight away. Open a few to check 
 
 The message can add a note:
 
-- "No department here is called “Sales”, so nobody was put in it. Add the department on the Departments tab, then import the file again." Here "department" means a team, and there is no Departments tab: add the team with **Add a team**, then import the file again. The people were still added.
+- "Nothing under “Who takes which calls” is called “Sales”, so nobody was put in it. Add it there, then import the file again." Press **Add what callers ask about**, give the row that name under **What callers call this**, then import the file again. The people were still added.
 - "Columns not used: …", listing columns that were ignored.
 
 ## A bad file
@@ -132,8 +132,8 @@ If anything in the file is wrong, nothing at all is imported. The message lists 
   <Accordion title="How many people can I import?">
     Up to 200 in one file. For more, split them across files.
   </Accordion>
-  <Accordion title="Can I import teams?">
-    No. Teams must be added on the page with **Add a team**. The file can then put people into them through the department column.
+  <Accordion title="Can I import who takes which calls?">
+    No. Add each row on the page with **Add what callers ask about**. The file can then choose people for them through the department column, using the name under **What callers call this**.
   </Accordion>
   <Accordion title="I imported the wrong file. Can I undo it?">
     There is no undo. Remove the people you did not want, or correct them, by opening each one. Nothing reaches callers until you press **Go live** or **Publish changes**.
