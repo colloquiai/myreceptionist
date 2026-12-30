@@ -37,7 +37,7 @@ The first row of the file must name the columns. Only **name** is required. Capi
 | Column | What to put in it |
 |---|---|
 | name | The person's name, as callers ask for them. Required on every row. |
-| phone_number (or desk_number) | Their desk number, starting with + and the country code, like +61352468897. Spaces, brackets, dots and dashes are taken out for you. |
+| phone_number (or desk_number) | Their desk number, starting with + and the country code, like +61355500123. Spaces, brackets, dots and dashes are taken out for you. |
 | mobile_number (or mobile) | Their mobile, the same way. |
 | email_address (or email) | Their email address. |
 | availability_start (or available_from) | For a person with hours of their own: when calls can start being put through to them, such as 09:00. 9:00, 5pm and 5:30 PM also work. See [The two hours columns](#the-two-hours-columns). |
@@ -117,7 +117,7 @@ If anything in the file is wrong, nothing at all is imported. The message lists 
 | A quote mark is opened and never closed, so the rows cannot be told apart. | Find the stray " in the file and remove it or close it. |
 | Row 3: No name. | Fill in the name on that row. |
 | Row 4: The same name as row 2. | Each name can appear once. Remove or rename one. |
-| Row 2: phone_number “61400000003” must start with + and the country code, like +61352468897. If a spreadsheet removed the +, set that column to Text and type it again. | Add + and the country code. The second sentence shows when the number looks as if a spreadsheet took the + off. |
+| Row 2: phone_number “61400000003” must start with + and the country code, like +61355500123. If a spreadsheet removed the +, set that column to Text and type it again. | Add + and the country code. The second sentence shows when the number looks as if a spreadsheet took the + off. |
 | Row 2: email “sam@example” is not an email address. | Correct the email. |
 | Row 2: available_from “9.30” is not a time. Write it like 09:00 or 17:30. | Write the time with a colon. |
 | Row 2: Fill in both available_from and available_to, or leave both empty. | One of the two hours columns is filled in and the other is not. Fill in both, or clear both. |
