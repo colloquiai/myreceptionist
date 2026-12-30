@@ -52,7 +52,7 @@ My Receptionist can fill in these rows from your website:
 
 | Card | Rows it can fill in |
 |---|---|
-| **Your business** | **Business name**, **About the business**, **What callers usually need help with**, **Advice the receptionist must never give**, **Timezone** |
+| **Your business** | **Business name**, **About the business**, **Advice the receptionist must never give**, **Timezone** |
 | **Opening hours** | **Office hours** |
 | **What it says** | **Words to listen for** |
 
@@ -70,7 +70,7 @@ Every row filled in from your website is marked so you can find it:
 - A line at the top of the page says, for example, "We filled in 6 things from your website. Check them." After **Still to check:** it names each row. Press a name to jump to that row.
 
 <Frame>
-  <img src="/images/receptionist/filled-from-website.png" alt="A receptionist's page just after reading a website: the line &quot;We filled in 4 things from your website. Check them. Still to check:&quot; with the names, the These look right button, and below, Your business rows tagged &quot;From your website&quot;." />
+  <img src="/images/receptionist/filled-from-website.png" alt="A receptionist's page just after reading a website: the line &quot;We filled in 6 things from your website. Check them. Still to check:&quot; with the names and the These look right button, the box &quot;Add these pages to the knowledge base?&quot;, the things to fix, and Your business rows tagged &quot;From your website&quot;." />
 </Frame>
 
 To clear the marks:
@@ -87,7 +87,13 @@ Read each value carefully before accepting it. For example, a dental practice's 
 
 ## Pages for the knowledge base
 
-If your website has pages that would help the receptionist answer questions (such as prices, services or frequently asked questions), a box appears on the page headed **Add these pages to the knowledge base?** It lists the pages it found, all ticked.
+To set up your receptionist, My Receptionist reads your home page and up to 11 more pages, 12 at most. If some of those pages would help the receptionist answer questions (such as prices, services or frequently asked questions), a box appears on the page headed **Add these pages to the knowledge base?** It lists those pages, all ticked.
+
+The box offers only a few pages. It says so in an amber note: "This is not your whole website. After adding these pages you can choose more."
+
+<Frame>
+  <img src="/images/receptionist/kb-offer.png" alt="The box &quot;Add these pages to the knowledge base?&quot; with the amber note &quot;This is not your whole website. After adding these pages you can choose more.&quot;, a list of ticked pages, and the Add to knowledge base and Skip buttons." />
+</Frame>
 
 <Steps>
   <Step title="Untick any page you do not want">
@@ -98,9 +104,42 @@ If your website has pages that would help the receptionist answer questions (suc
   </Step>
 </Steps>
 
-This makes a new knowledge base, named after your business, and gives it to this receptionist. The pages are kept up to date: they are read again regularly, so changes to your website are picked up. Only people who can choose a knowledge base see this box.
+This makes a new knowledge base, named after your business, and gives it to this receptionist. These pages are kept up to date: they are read again regularly, so changes to them are picked up. Only people who can choose a knowledge base see this box.
 
-Press **Skip** if you do not want any of them. If you press **Add to knowledge base** with nothing ticked, the box says "Tick at least one page, or choose Skip." See [What it knows](/receptionist/what-it-knows).
+Press **Skip** if you do not want any of them. If you press **Add to knowledge base** with nothing ticked, the box says "Tick at least one page, or choose Skip."
+
+### Add the rest of your website
+
+Once the pages are added, the box stays, in amber. It says, for example, "Only 3 pages of your website are in the knowledge base" and "The rest of your website has not been added. Add more pages to choose from it."
+
+<Frame>
+  <img src="/images/receptionist/kb-offer-more.png" alt="The amber box &quot;Only 3 pages of your website are in the knowledge base&quot; with the line &quot;The rest of your website has not been added. Add more pages to choose from it.&quot; and the Add more pages and Done buttons." />
+</Frame>
+
+<Steps>
+  <Step title="Press Add more pages">
+    The **Add a website** box opens with your website's address already in it, and looks up its pages for you.
+  </Step>
+  <Step title="Untick any page you do not want">
+    The pages not yet in the knowledge base start ticked. Pages already in it are marked **Already added** and cannot be ticked again. The line above the list ends by saying how many, for example "3 are already in the knowledge base." If every page found is already there, pressing **Add** says "Every page found is already in the knowledge base."
+  </Step>
+  <Step title="Press Add">
+    The pages go into the same knowledge base, and the amber box goes away.
+  </Step>
+</Steps>
+
+<Frame>
+  <img src="/images/receptionist/kb-more-pages.png" alt="The Add a website box opened from Add more pages: the website address filled in, and a list of pages, some ticked and some marked Already added." />
+</Frame>
+
+Press **Done** instead if you do not want any more pages. You can add more at any time on the **What it knows** card.
+
+Two things to know:
+
+- **Pages you add later may be read once only.** If so, the message after **Add** says that "keep up to date" was not turned on for this website, so it is read once only, and the website's row in the table says **read once**. If you later change those pages on your website, remove that row from the knowledge base and add the pages again.
+- **Some websites do not list their pages.** Then the box says "This website does not list its pages, so only the page you entered can be read. To add other pages, add each address the same way." Type the address of each page you want, one at a time.
+
+See [What it knows](/receptionist/what-it-knows).
 
 ## If the website could not be read
 
@@ -183,6 +222,7 @@ Your new receptionist's page has six cards. Work through each one, then press **
 | "Reading your website did not finish. You can set it up by hand." | The reading stopped part way. Press **Read again**, or **Set it up by hand**. |
 | "We read your website but found nothing we could fill in. Set it up below by hand." | Nothing usable was found. Fill in the cards yourself. |
 | "Too many websites read just now. Try again later, or set it up by hand." | There is a limit on how many websites can be read in an hour and in a day. Wait, or set it up by hand. |
+| "This workspace already has five receptionists on free minutes, which is the most it can have. Nothing was changed." | Owners are told to "Put one of them on a plan in Billing, or delete one, then try again." Anyone else is told to ask the owner to do that. See [Free minutes](/billing/free-minutes#five-receptionists-at-most). |
 | "We read the first 12 pages of your website." | Only the first 12 pages were read. Check that nothing important is missing. |
 | "Your website has more text than we read; we read the first part of it." | Only the first part of your website was read. Check that nothing important is missing. |
 
@@ -193,6 +233,9 @@ If the reading fails, you choose whether to read again, set the receptionist up 
 <AccordionGroup>
   <Accordion title="Does anything from my website go to callers straight away?">
     No. Nothing reaches a phone call until you press **Go live**, and **Go live** is refused while any row is still marked **From your website**.
+  </Accordion>
+  <Accordion title="Is my whole website in the knowledge base?">
+    No. Only the pages you ticked are in it. The **What it knows** card shows how many, for example "3 pages from https://harbourplumbing.example". To add more, press **Add more pages** on the amber box, or **Add a website** on the **What it knows** card. See [What it knows](/receptionist/what-it-knows#add-website-pages).
   </Accordion>
   <Accordion title="Why are no people or teams filled in?">
     The people and teams decide where real calls end up, so My Receptionist leaves them to you. Add them on the **People and teams** card.
